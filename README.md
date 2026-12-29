@@ -1,4 +1,4 @@
-# 🌌 Netraverse - Digital Product Storefront
+# Netraverse - Digital Product Storefront
 
 *Netraverse* adalah antarmuka web *landing page* dan toko digital yang dirancang modern, cepat, dan responsif untuk platform penjualan produk atau layanan digital.
 
@@ -9,32 +9,35 @@
 
 ---
 
-## 🚀 Live Demo
-Akses antarmuka website secara langsung di sini: **(https://netraverse.vercel.app/)**
+## Live Demo
+Akses antarmuka website secara langsung di sini: [https://netraverse-shop.vercel.app/](https://netraverse-shop.vercel.app/)
 
 ---
 
-## 🌟 Fitur Utama
+## Fitur Utama
 - **Modern Landing Page Interface:** Desain visual yang bersih dan menarik untuk memamerkan produk digital.
 - **Responsive Layout:** Dioptimalkan agar tampil rapi di berbagai ukuran layar (Mobile, Tablet, Desktop).
-- **Interactive UI Components:** Elemen antarmuka interaktif berbasis Vanilla JavaScript.
+- **Dynamic Product Detail & WhatsApp Order:** Data produk terpusat di `script.js` lengkap dengan slider gambar (Swiper) dan tombol pemesanan langsung ke WhatsApp.
+- **Live Search:** Filter produk secara langsung berdasarkan kata kunci.
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 - **HTML5:** Struktur tata letak antarmuka web.
 - **CSS3:** Styling visual dan responsivitas desain.
 - **JavaScript (Vanilla JS):** Pengolahan logika interaktivitas elemen web.
-- **Vercel:** Hosting dan automatisasi deployment.
+- **Vercel:** Hosting dan otomatisasi deployment.
 
 ---
 
-## 💻 Cara Menjalankan Secara Lokal
+## Cara Menjalankan Secara Lokal
 
 1. **Clone repository ini:**
    ```bash
-   git clone [https://github.com/maulanaazharid/Netraverse.git](https://github.com/maulanaazharid/Netraverse.git)
+   git clone https://github.com/maulanaazharid/Netraverse.git
+   ```
 2. **Masuk ke direktori proyek:**
+   ```bash
    cd Netraverse
-3. **Buka berkas index.html secara langsung di browser Anda.**
-   
+   ```
+3. **Buka berkas `index.html` secara langsung di browser Anda.**
